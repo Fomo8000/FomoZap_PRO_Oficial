@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>FomoZap Pro - Automação Oficial</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="hero">
+    <div class="hero-content">
+      <h1>FomoZap Pro - Automação Oficial</h1>
+      <p>Transforme o WhatsApp em sua máquina automática de lucros 💸</p>
+      <div class="buttons">
+        <a class="btn ghost" href="https://wa.me/5521991665351?text=Olá!%20Tenho%20dúvidas%20sobre%20o%20FomoZap%20Pro" target="_blank">💬 Tirar dúvidas no WhatsApp</a>
+        <a class="btn" href="#planos">⬇️ Ver planos disponíveis</a>
+      </div>
+    </div>
+  </header>
+
+  <main class="container">
+    <section id="planos" class="card">
+      <h2>Escolha seu plano</h2>
+      <form id="buyForm" class="form">
+        <label>Nome completo</label>
+        <input id="name" placeholder="Seu nome" required>
+
+        <label>WhatsApp (com DDD)</label>
+        <input id="phone" placeholder="21991665351" required>
+
+        <label>Plano desejado</label>
+        <select id="plan" required>
+          <option value="30" data-price="49.99">30 dias - R$ 49,99</option>
+          <option value="60" data-price="89.99">60 dias - R$ 89,99</option>
+          <option value="90" data-price="129.99">90 dias - R$ 129,99</option>
+        </select>
+
+        <div id="priceLabel" class="price">R$ 49,99</div>
+        <button class="btn" type="submit">🛒 Gerar Chave PIX</button>
+      </form>
+    </section>
+
+    <section id="pixSection" class="card hidden">
+      <h2>Pagamento via PIX</h2>
+      <p class="muted">Copie a chave abaixo e envie o pagamento pelo seu banco:</p>
+      <div class="pixBox">
+        <input id="pixKey" readonly value="21971325760">
+        <button class="btn ghost" id="copyPix">📋 Copiar chave</button>
+      </div>
+      <p class="muted">Após o pagamento, clique abaixo para confirmar:</p>
+      <button class="btn success" id="btnPaid">✅ Já paguei</button>
+    </section>
+
+    <section class="card">
+      <h2>Suporte</h2>
+      <p class="muted">Caso precise de ajuda, entre em contato com nosso suporte oficial:</p>
+      <a class="btn ghost" href="https://wa.me/5521991665351?text=Olá!%20Preciso%20de%20ajuda%20com%20o%20FomoZap%20Pro" target="_blank">💬 Falar com suporte no WhatsApp</a>
+    </section>
+  </main>
+
+  <footer class="footer">© 2025 FomoZap Pro - Todos os direitos reservados</footer>
+  <script src="script.js"></script>
+</body>
+</html>
